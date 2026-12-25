@@ -360,14 +360,6 @@ The findings highlight interesting patterns, particularly around Extreme Greed, 
 
 Overall, the project demonstrates how exploratory data analysis can transform raw trading data into meaningful observations and support more informed decision-making.
 
-## 👨‍💻 Author
-
-**Mani Ratan**
-
-- GitHub: [mani787060](https://github.com/mani787060)
-- LinkedIn: [Mani Ratan](https://www.linkedin.com/in/mani-ratan-159963289)
-- Email: mani787060@gmail.com
-
 ---
 
 *Submitted as part of the Primetrade.ai Data Science Internship application process.*
