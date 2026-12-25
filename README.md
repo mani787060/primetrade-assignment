@@ -6,7 +6,7 @@ An exploratory data analysis project investigating the relationship between **Bi
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 Does market sentiment influence how traders perform?
 
@@ -19,7 +19,7 @@ The analysis investigates how trading performance, win rates, position sizes, an
 
 The primary objective is to identify meaningful patterns in trader behavior and translate the findings into practical, data-driven trading insights.
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Explore historical trading activity and Bitcoin market sentiment.
 - Clean and preprocess both datasets.
@@ -32,7 +32,7 @@ The primary objective is to identify meaningful patterns in trader behavior and 
 - Compare individual trader performance across sentiment conditions.
 - Develop actionable insights based on the analysis.
 
-## 📂 Datasets
+## Datasets
 
 The project uses two datasets.
 
@@ -80,7 +80,7 @@ The sentiment categories include:
 
 > Both datasets are used to investigate historical patterns. The findings should not be interpreted as proof that sentiment directly causes changes in trading performance.
 
-## 🛠️ Tools and Technologies
+## Tools and Technologies
 
 | Technology | Purpose |
 |---|---|
@@ -89,7 +89,7 @@ The sentiment categories include:
 | NumPy | Numerical computations |
 | Matplotlib | Data visualization |
 
-## 📖 Methodology and Analysis Workflow
+## Methodology and Analysis Workflow
 
 The project follows a structured data analysis workflow.
 
@@ -225,7 +225,7 @@ Present the major findings and numerical observations from the analysis.
 
 The final summary connects the analytical results with practical interpretations.
 
-## 📊 Key Findings
+## Key Findings
 
 The following findings are reported by the analysis in this project.
 
@@ -265,7 +265,7 @@ This suggests a potentially interesting relationship between market sentiment an
 
 > **Important:** These are descriptive findings from the analyzed data. They do not establish causation, guarantee future performance, or account for every possible trading risk. Average PnL and win rate should also be interpreted alongside trade count, fees, exposure, and risk.
 
-## 🔍 Important Analytical Considerations
+## Important Analytical Considerations
 
 When interpreting the results, several factors should be considered:
 
@@ -277,7 +277,7 @@ When interpreting the results, several factors should be considered:
 - **Data Alignment:** Trading timestamps and daily sentiment dates must be aligned consistently.
 - **Survivorship and Selection Bias:** The analyzed accounts may not represent every trader or trading strategy.
 
-## 📁 Project Structure
+## Project Structure
 
 The repository contains the Python analysis file and supporting project documentation and datasets.
 
@@ -292,7 +292,7 @@ primetrade-assignment/
 
 *The filename shown above should match the actual Python file uploaded to the repository.*
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -334,7 +334,7 @@ python primetrade_assignment.py
 
 Replace the filename with the actual Python filename if it differs.
 
-## 📈 Skills Demonstrated
+## Skills Demonstrated
 
 This project demonstrates practical experience in:
 
@@ -350,7 +350,7 @@ This project demonstrates practical experience in:
 - Data visualization.
 - Translating analytical findings into business insights.
 
-## 💡 Conclusion
+## Conclusion
 
 This project explores how Bitcoin market sentiment relates to trader performance on the Hyperliquid decentralized exchange.
 
